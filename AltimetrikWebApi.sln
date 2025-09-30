@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AltimetrikWebApi", "AltimetrikWebApi\AltimetrikWebApi.csproj", "{136BE60D-8A53-4EAB-8DAE-D53729F4305A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Altimetrik.XUnit", "Altimetrik.XUnit\Altimetrik.XUnit.csproj", "{7DB3ACB7-D12D-4AEF-B2BE-734F9FB9EC84}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Altimetrik.NUnit", "Altimetrik.NUnit\Altimetrik.NUnit.csproj", "{D5A1FE5F-50EB-43C3-8CD7-8A51B0ACC9FF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{136BE60D-8A53-4EAB-8DAE-D53729F4305A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{136BE60D-8A53-4EAB-8DAE-D53729F4305A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{136BE60D-8A53-4EAB-8DAE-D53729F4305A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{136BE60D-8A53-4EAB-8DAE-D53729F4305A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7DB3ACB7-D12D-4AEF-B2BE-734F9FB9EC84}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DB3ACB7-D12D-4AEF-B2BE-734F9FB9EC84}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DB3ACB7-D12D-4AEF-B2BE-734F9FB9EC84}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DB3ACB7-D12D-4AEF-B2BE-734F9FB9EC84}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D5A1FE5F-50EB-43C3-8CD7-8A51B0ACC9FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D5A1FE5F-50EB-43C3-8CD7-8A51B0ACC9FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D5A1FE5F-50EB-43C3-8CD7-8A51B0ACC9FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D5A1FE5F-50EB-43C3-8CD7-8A51B0ACC9FF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E590BD60-B4EC-42F1-82FB-208AE5A186A5}
+	EndGlobalSection
+EndGlobal
